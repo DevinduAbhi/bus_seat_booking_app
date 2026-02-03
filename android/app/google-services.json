@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "368672457811",
+    "project_id": "us-seat-booking-app-e72-1ec21",
+    "storage_bucket": "us-seat-booking-app-e72-1ec21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368672457811:android:ae711edafab7207c7db2a6",
+        "android_client_info": {
+          "package_name": "com.example.bus_seat_booking_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3aLkBgNxAnP-CZ9ZFDcOW50OA342UEI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

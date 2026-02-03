@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Temporary open rules for demo (expires after date)
+    function demoNotExpired() {
+      // Change this date if you want more time
+      return request.time < timestamp.date(2026, 3, 1);
+    }
+
+    match /{document=**} {
+      allow read, write: if demoNotExpired();
+    }
+  }
+}
